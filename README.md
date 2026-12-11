@@ -1,4 +1,12 @@
-# Restaurant Revenue Analytics - Group 08
+# Restaurant Revenue Analytics
+
+Python · Streamlit · Pandas · Data Visualization · Business Analytics
+
+The objective of this project is to analyze restaurant sales data (2023–2024) and turn revenue patterns into actionable decisions to help the owner increase income while gaining more free time.
+
+The analysis covers 686 calendar days (537 active revenue-generating days, €130,577.20 total revenue, and €243.16 average revenue per active day), including a comparable period view (February 15 – December 31) to account for the partial 2023 start date.
+
+Key findings show that Saturday is the highest-performing day on average, Tuesday records the lowest average revenue, card payments drive sales, and delivery platforms (Deliveroo, Uber Eats) have no recorded revenue—supporting practical recommendations such as considering closing on Tuesdays for more free time, prioritizing staffing on Saturdays, and exploring delivery partnerships.
 
 ## Project files
 
