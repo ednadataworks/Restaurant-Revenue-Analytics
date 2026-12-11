@@ -55,11 +55,3 @@ python3 -m streamlit run app.py
 
 The app reads `data/group_08.csv` relative to `app.py`, so it does not depend on
 the folder's absolute location.
-
-## Contribution
-
-- Ines: Code and App (20%)
-- Edna: Code and App (20%)
-- Sanah: Analysis/Statistics (20%)
-- Nisrine: Recommendations and Presentation (20%)
-- Hiba: Recommendations and Presentation (20%)
